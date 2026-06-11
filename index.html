@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>TechStore</h1>
+
+<h2>Каталог товаров</h2>
+
+<div class="product">
+    <h3>Наушники</h3>
+    <p>2500 ₽</p>
+    <button onclick="addToCart('Наушники', 2500)">Купить</button>
+</div>
+
+<div class="product">
+    <h3>Клавиатура</h3>
+    <p>3500 ₽</p>
+    <button onclick="addToCart('Клавиатура', 3500)">Купить</button>
+</div>
+
+<div class="product">
+    <h3>Мышь</h3>
+    <p>1500 ₽</p>
+    <button onclick="addToCart('Мышь', 1500)">Купить</button>
+</div>
+
+<hr>
+
+<h2>Корзина</h2>
+
+<p>Товаров: <span id="count">0</span></p>
+<p>Сумма: <span id="total">0</span> ₽</p>
+
+<button onclick="pay()">Оплатить</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
